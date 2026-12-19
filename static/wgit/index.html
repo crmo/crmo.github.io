@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WGit 使用帮助 · WGit Support</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+</head>
+<body>
+<main>
+<header>
+<a class="brand" href="index.html"><img src="icon.png" alt="">WGit</a>
+<nav><a href="#zh">简体中文</a><a href="#en" lang="en">English</a><a href="privacy.html">隐私 / Privacy</a></nav>
+</header>
+<section id="zh">
+<h1>WGit 使用帮助</h1>
+<p>WGit 是一款 Mac 上的 Git 客户端。如需帮助或反馈问题，请发邮件至 <a href="mailto:crmoalpha@gmail.com?subject=WGit">crmoalpha@gmail.com</a>。</p>
+<h3>如何打开第一个仓库？</h3>
+<p>商店版内置 Git，支持搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。按 ⌘O 选择仓库根目录，或在欢迎页选择“新建仓库”，使用一个空文件夹。</p>
+<h3>如何检查这次提交的内容？</h3>
+<p>按 ⌘1，选择有修改的文件。点击改动行的行号来选择要暂存的内容，再点“暂存所选行”。切到“已暂存”核对差异，填写提交标题，按 ⌘↩ 提交。首次提交前可在“WGit → Git 提交身份”设置默认姓名和邮箱，仓库已有配置优先。</p>
+<h3>为什么拉取或推送失败？</h3>
+<p>核对远端地址和仓库访问权限。商店版使用独立的沙盒配置，不能直接读取终端中的全部 SSH 密钥、Git 配置或外部工具。请使用当前仓库中可用的认证方式。可以在窗口底部展开操作日志，查看失败的命令。请勿发送密钥、令牌、仓库地址或未脱敏的日志。</p>
+<h3>如何切换语言或报告问题？</h3>
+<p>按 ⌘,，打开“通用 → 界面语言”。报告问题时，请提供 WGit 和 macOS 版本、复现步骤和预期结果。请先遮挡截图中的私人信息与代码。</p>
+</section>
+<section id="en" lang="en">
+<h2>WGit Support</h2>
+<p>For help with WGit for Mac or to suggest a feature, email <a href="mailto:crmoalpha@gmail.com?subject=WGit">crmoalpha@gmail.com</a>.</p>
+<h3>How do I switch to English?</h3>
+<p>Press Command-Comma, select 通用 (General), then choose English under 界面语言 (Interface language).</p>
+<h3>How do I open a repository?</h3>
+<p>The Mac App Store edition includes Git and requires Apple silicon and macOS 14 or later. Press Command-O to select a repository’s root folder, or create a repository in an empty folder from the welcome screen.</p>
+<h3>How do I check what will be committed?</h3>
+<p>Press Command-1 and select a changed file. Click the line numbers beside edits to select and stage individual lines. Review the Staged tab, enter a summary, then press Command-Return. Choose WGit → Git Identity to set your name and email. Repository settings take precedence.</p>
+<h3>Why did a pull or push fail?</h3>
+<p>Check your remote URL, repository permissions and authentication. The app uses its own sandboxed settings and may not have access to SSH keys, configuration or tools available in Terminal. Expand the activity log to identify the command that failed. If you contact support, include your macOS and WGit versions, steps to reproduce the issue, and what you expected. Remove code, private paths, remote URLs, tokens and keys from any screenshots or logs.</p>
+</section>
+<footer><a href="privacy.html">隐私政策</a> · <a href="privacy.html#en" lang="en">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
